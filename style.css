@@ -1,0 +1,108 @@
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.intro, .sports, .life, .food, .follow {
+  background-color: #FFFFFF;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.intro:hover, .sports:hover, .life:hover, .food:hover, .follow:hover {
+  transform: translateY(-4px);
+}
+
+body {
+  background-color: #FAF4FF;
+  color: #2C2C2C;
+  font-family: "Georgia", serif;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: "Palatino Linotype", serif;
+}
+
+h1 {
+  color: #9D4EDD; 
+  font-size: 38px;
+  font-weight: 600;
+}
+
+h2 {
+  color: #C77DFF;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+h3 {
+  color: #8D99AE;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.img-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.btn-blue {
+  background-color: #9D4EDD;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #7B2CBF;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #C77DFF;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #7B2CBF;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  margin: 0 10px;
+}
+
+.list-inline i {
+  font-size: 40px;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 90%;
+  }
+}
